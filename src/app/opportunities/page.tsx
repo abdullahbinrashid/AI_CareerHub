@@ -1,0 +1,6 @@
+import { opportunities } from "@/lib/data";
+import { OpportunityCard } from "@/components/opportunity-card";
+
+export default function OpportunitiesPage() {
+  return <main className="mx-auto max-w-7xl px-5 py-12 lg:px-8 lg:py-16"><div className="max-w-2xl"><p className="eyebrow">The opportunity board</p><h1 className="mt-3 text-4xl font-semibold sm:text-5xl">Find work that fits.</h1><p className="mt-4 text-lg leading-8 text-[var(--ink-muted)]">Thoughtful roles from teams looking for curious people. Explore by instinct, then follow the thread.</p></div><div className="mt-12 flex flex-wrap gap-2 border-b border-[var(--line)] pb-5"><button className="rounded-full bg-[var(--foreground)] px-4 py-2 text-sm font-bold text-white">All opportunities</button><button className="rounded-full border border-[var(--line)] px-4 py-2 text-sm font-semibold">Internships</button><button className="rounded-full border border-[var(--line)] px-4 py-2 text-sm font-semibold">Remote</button><button className="rounded-full border border-[var(--line)] px-4 py-2 text-sm font-semibold">Design & brand</button></div><div className="mt-3">{opportunities.map((item) => <OpportunityCard item={item} key={item.id} />)}</div></main>;
+}
