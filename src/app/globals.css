@@ -106,7 +106,6 @@ body {
 }
 
 a {
-  color: rgb(140, 134, 134);
   text-decoration: none;
 }
 
@@ -123,6 +122,10 @@ a {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+}
+
+div[class~="bg-[#f5df9a]"] > p:first-child {
+  color: #4b554f;
 }
 
 .dark {
